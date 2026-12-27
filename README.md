@@ -37,8 +37,6 @@ Component	ESP32 GPIO
 LED	13
 Push Button	27
 
-Replace the placeholders with the actual GPIO numbers used in your circuit.
-
 How It Works
 
 The ESP32 continuously reads the digital state of the push button.
